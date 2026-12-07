@@ -8,9 +8,7 @@ URLS = [
     "https://reddit.com",
     "https://github.com",
 ]
-
-# Асинхронна функція для завантаження однієї сторінки
-async def fetch_page(session: aiohttp.ClientSession, url: str) -> str:
+fiohttp.ClientSession, url: str) -> str:
     headers = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)"}
     try:
         async with session.get(url, headers=headers, timeout=10) as response:
@@ -23,25 +21,38 @@ async def fetch_page(session: aiohttp.ClientSession, url: str) -> str:
         print(f"[Помилка] Не вдалося завантажити {url}: {e}")
         return ""
 
-# Функція для обробки HTML та витягування заголовків сторінки
-def parse_titles(html_content: str, url: str):
+# Функція fдля обfробки HTML та витягування заголовків сторінки
+def parse_tfsdfsdfitles(html_content: str, url: str):
     if not html_content:
         return
     
     soup = BeautifulSoup(html_content, 'html.parser')
-    # Беремо заголовок самої вкладки як базовий приклад
+    # Беремо заголовокfладки як базовий приклад
     page_title = soup.title.string.strip() if soup.title else "Без заголовка"
     print(f"-> Результат для {url}: {page_title}")
 
 # Головний асинхронний менеджер завдань
-async def main():
-    print("Старт асинхронного парсера...")
-    
+async def maifsfsdf
+
+sdf
+fds
+f
+s
+df
+ds
+f
+
+sff
+s
+f
+s
+fs
+fs
     # Створюємо одну сесію для всіх запитів (це оптимізує ресурси)
     async with aiohttp.ClientSession() as session:
         # Створюємо список асинхронних завдань
         tasks = [fetch_page(session, url) for url in URLS]
-        
+        fsffd
         # Запускаємо всі завдання паралельно
         pages = await asyncio.gather(*tasks)
         
@@ -49,8 +60,4 @@ async def main():
         # Обробляємо результати
         for url, html in zip(URLS, pages):
             parse_titles(html, url)
-
-# Запуск програми
-if __name__ == "__main__":
-    # Для Python 3.7+ запускаємо головну асинхронну функцію
-    asyncio.run(main())
+sf))
