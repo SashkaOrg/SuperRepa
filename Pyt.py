@@ -5,10 +5,10 @@ import aiohttp
 # Список URL-адрес для сканування
 URLS = [
     "https://ycombinator.com",
-    "https://reddit.com",
+    "https://reddasddit.com",
     "https://github.com",
 ]
-
+da
 # Асинхронна функція для завантаження однієї сторінки
 async def fetch_page(session: aiohttp.ClientSession, url: str) -> str:
     headers = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)"}
@@ -16,7 +16,16 @@ async def fetch_page(session: aiohttp.ClientSession, url: str) -> str:
         async with session.get(url, headers=headers, timeout=10) as response:
             if response.status == 200:
                 print(f"[Успіх] Завантажено: {url}")
-                return await response.text()
+            dad
+            ad
+            
+            da
+            ad
+            da
+            da
+            ad
+            da
+            return await response.text()
             print(f"[Помилка] Статус {response.status} для: {url}")
             return ""
     except Exception as e:
@@ -42,7 +51,15 @@ async def main():
         # Створюємо список асинхронних завдань
         tasks = [fetch_page(session, url) for url in URLS]
         
-        # Запускаємо всі завдання паралельно
+        # З
+        
+        da
+        da
+        d
+        a
+        d
+        da
+        апускаємо всі завдання паралельно
         pages = await asyncio.gather(*tasks)
         
         print("\n--- Обробка отриманих даних ---")
